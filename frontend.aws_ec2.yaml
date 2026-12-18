@@ -8,3 +8,5 @@ filters:
 
 hostsname:
 - private-ip=address
+keyed_groups:
+ key: tags.Name
