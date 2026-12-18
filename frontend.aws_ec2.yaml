@@ -1,13 +1,15 @@
 plugin: amazon.aws.aws_ec2
 
 regions:
-- us-east-1
-filters:
- instance-state-name: running
- tag:Name: roboshop-frontend
+  - us-east-1
 
-hostsname:
-- private-ip-address
+filters:
+  instance-state-name: running
+  tag:Name: roboshop-frontend
+
+hostnames:
+  - private_ip_address
+
 keyed_groups:
-key: tags.Name
- 
+  - key: tags.Name
+    prefix: tag_Name
